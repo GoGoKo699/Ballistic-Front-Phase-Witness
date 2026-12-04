@@ -23,7 +23,7 @@ A contiguous midpoint $`\pi`$ pulse changes the arrival profile. Divide the dete
 
 - [Model, results and proofs](science/README.md)
 - [Finite chain and apparatus](science/finite-apparatus.md)
-- [Watrous bridge](learning/BRIDGE.md) and [30 milestones](learning/MILESTONES.md)
+- [Watrous bridge](learning/ANCHOR_BRIDGE.md) and [30 milestones](learning/MILESTONES.md)
 - [Verification](verification/README.md)
 - [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib)
 
