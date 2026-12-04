@@ -20,7 +20,7 @@ The front estimates give $`s_0(B),s_1(B)\asymp\sqrt l\,t^{-1/3}`$ and $`s_0(B)-s
 Let $`Y`$ be the number of occupied block endpoints in a single shot. The detector state remains Gaussian under the passive circuit. The difference of the two expectations is $`\Theta(\delta b w/t)`$. Under either hypothesis the variance is bounded by the mean. Indeed, the law of the number in the retained subspace is the law of a sum of independent occupied orbitals after diagonalizing the restricted one-body matrix. Every such Bernoulli term has variance bounded by its mean. It follows that
 
 ```math
-\operatorname{Var}_h(Y)\le \mathbb{E}_h Y
+\mathrm{Var}_h(Y)\le \mathbb{E}_h Y
 \le C\left(\frac{b}{m}\nu+\delta b t^{-2/3}\right),
 \qquad h=0,1.
 ```

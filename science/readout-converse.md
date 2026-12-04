@@ -30,13 +30,13 @@ For $`|i-j|>2d`$, the two supports are disjoint. Rotating the charge on the supp
 
 ```math
 \frac{\delta}{\nu(1-\nu)}V X_{D_{[d]}} V^*,
-\qquad X_A=d\Gamma(A)-\nu\operatorname{tr}(A)I.
+\qquad X_A=d\Gamma(A)-\nu\mathrm{tr}(A)I.
 ```
 
 The diagonal map contracts the $`\tau_\nu`$-weighted squared norm, since $`|\langle z|B|z\rangle|^2\le\langle z|B^*B|z\rangle`$ for each $`z`$. The reference commutes with $`V`$. Diagonalize a Hermitian $`A`$ by a mode rotation, under which the reference state is invariant. Then $`X_A`$ is a sum of independent centered occupation variables weighted by the eigenvalues of $`A`$, and
 
 ```math
-\operatorname{tr}(\tau_\nu X_A^2)=\nu(1-\nu)\|A\|_F^2.
+\mathrm{tr}(\tau_\nu X_A^2)=\nu(1-\nu)\|A\|_F^2.
 ```
 
 Write $`f(p,q)=\sum_z\sqrt{p(z)q(z)}`$ for classical root fidelity. Both likelihoods are at least $`1/2`$, so $`2(1-f(p_0,p_1))`$ is bounded by a constant times the reference expectation of the squared likelihood difference. There are $`O(bm)`$ entries in the retained band for $`m=\min\{b,d+1\}`$. Each has magnitude $`O(w/t)`$ by the [front bounds](front-amplitudes.md). This gives the circuit-depth uniform estimate
@@ -81,7 +81,7 @@ At zero filling only the second term is needed. The maximum is within a factor o
 
 ## Unrestricted quantum endpoint
 
-At positive filling, the relative entropy $`D_{\rm rel}(\rho_1\|\rho_0)`$ is at most $`\operatorname{tr}[(\rho_1-\rho_0)^2\rho_0^{-1}]`$. In their eigenbases, Jensen's inequality bounds the relative entropy by $`\log \operatorname{tr}(\rho_1^2\rho_0^{-1})`$. Apply $`\log x\le x-1`$ and use that both states have trace one. Since $`\rho_0\succeq\tau_\nu/2`$, its inverse is at most $`2\tau_\nu^{-1}`$. The exact operator likelihood and the reference variance identity then give
+At positive filling, the relative entropy $`D_{\rm rel}(\rho_1\|\rho_0)`$ is at most $`\mathrm{tr}[(\rho_1-\rho_0)^2\rho_0^{-1}]`$. In their eigenbases, Jensen's inequality bounds the relative entropy by $`\log \mathrm{tr}(\rho_1^2\rho_0^{-1})`$. Apply $`\log x\le x-1`$ and use that both states have trace one. Since $`\rho_0\succeq\tau_\nu/2`$, its inverse is at most $`2\tau_\nu^{-1}`$. The exact operator likelihood and the reference variance identity then give
 
 ```math
 D_{\rm rel}(\rho_1\|\rho_0)
@@ -89,4 +89,4 @@ D_{\rm rel}(\rho_1\|\rho_0)
 \le C\frac{\delta^2 b^2 w^2}{\nu t^2}.
 ```
 
-Quantum root fidelity is at least $`\operatorname{tr}(\sqrt{\rho_1}\sqrt{\rho_0})\ge \exp(-D_{\rm rel}/2)`$, the latter inequality again following from Jensen in the two eigenbases. Both this estimate and the low-filling channel bound hold on the full detector states. Tensorizing therefore gives the same lower bound with $`m=b`$ against an arbitrary joint detector measurement across shots. The explicit depth-$`b-1`$ circuit attains that order.
+Quantum root fidelity is at least $`\mathrm{tr}(\sqrt{\rho_1}\sqrt{\rho_0})\ge \exp(-D_{\rm rel}/2)`$, the latter inequality again following from Jensen in the two eigenbases. Both this estimate and the low-filling channel bound hold on the full detector states. Tensorizing therefore gives the same lower bound with $`m=b`$ against an arbitrary joint detector measurement across shots. The explicit depth-$`b-1`$ circuit attains that order.

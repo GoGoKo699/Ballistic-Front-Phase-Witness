@@ -1,6 +1,6 @@
 # Front amplitudes and phase mask
 
-Let $`s=t/2`$, let $`X`$ be the detector interval, and let $`P_X`$ restrict a one-particle wavefunction to it. The position-space free propagator for the stated hopping Hamiltonian is $`U(u)_{xy}=i^{x-y}J_{x-y}(u)`$, from Fourier transformation of the dispersion $`-\cos k`$. With $`M=\operatorname{diag}(e^{i\phi_y})`$ and $`v_0=P_X U(t)|0\rangle`$, $`v_1=P_X U(s) M U(s)|0\rangle`$, the exact amplitudes satisfy
+Let $`s=t/2`$, let $`X`$ be the detector interval, and let $`P_X`$ restrict a one-particle wavefunction to it. The position-space free propagator for the stated hopping Hamiltonian is $`U(u)_{xy}=i^{x-y}J_{x-y}(u)`$, from Fourier transformation of the dispersion $`-\cos k`$. With $`M=\mathrm{diag}(e^{i\phi_y})`$ and $`v_0=P_X U(t)|0\rangle`$, $`v_1=P_X U(s) M U(s)|0\rangle`$, the exact amplitudes satisfy
 
 ```math
 i^{-x}v_0(x)=J_x(t),\qquad
@@ -29,7 +29,7 @@ The first line uses $`w\le c t^{1/3}`$. Expanding the difference of two outer pr
 
 ## Centered sign flip
 
-In the turning-point region, $`u^{1/3}J_n(u)`$ approaches $`2^{1/3}\operatorname{Ai}\big(2^{1/3}(n-u)/u^{1/3}\big)`$ uniformly when $`(n-u)/u^{1/3}`$ stays in a compact interval. The Airy factor is positive and bounded away from zero near the origin. Choose the width constant small enough to keep both half-legs and the full amplitude within this region over the detector and mask. [DLMF §10.19(iii)](https://dlmf.nist.gov/10.19.iii) · [DLMF §10.20(i)](https://dlmf.nist.gov/10.20.i)
+In the turning-point region, $`u^{1/3}J_n(u)`$ approaches $`2^{1/3}\mathrm{Ai}\big(2^{1/3}(n-u)/u^{1/3}\big)`$ uniformly when $`(n-u)/u^{1/3}`$ stays in a compact interval. The Airy factor is positive and bounded away from zero near the origin. Choose the width constant small enough to keep both half-legs and the full amplitude within this region over the detector and mask. [DLMF §10.19(iii)](https://dlmf.nist.gov/10.19.iii) · [DLMF §10.20(i)](https://dlmf.nist.gov/10.20.i)
 
 Set $`\phi_y=\pi`$ on the $`w`$ consecutive sites centered on the nearest integer to $`t/2`$. Write $`a_h(x)=i^{-x}v_h(x)`$. The unmasked amplitude $`a_0(x)`$ is positive and comparable to $`t^{-1/3}`$. Each summand in $`a_0(x)-a_1(x)`$ is positive and comparable to $`t^{-2/3}`$. Reducing the width constant if needed keeps the total subtraction below half the unmasked amplitude, uniformly for large $`t`$. Thus on the entire detector
 

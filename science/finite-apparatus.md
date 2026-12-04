@@ -13,14 +13,14 @@ K^{\rm open}_{xy}(s)=\sum_{k\in\mathbb Z}
 
 The sum satisfies the one-particle Schrödinger equation, vanishes at the walls and gives the identity at $`s=0`$. For the source-to-mask, mask-to-detector and source-to-detector legs of durations $`s=t/2,t/2,t`$, the direct distance is $`s+O(b+w+1)`$. Each image distance is at least the direct distance plus twice the smallest endpoint-to-wall distance. The lower bound follows from the explicit expressions for the two nearest reflected distances and for the closest translated distance. For sufficiently large fixed $`C`$ and small fixed $`b/t^{1/3},w/t^{1/3}`$, all image lengths exceed $`s+c_0 C s^{1/3}`$ with an absolute constant $`c_0>0`$.
 
-For $`n=s+u s^{1/3}`$ and $`1\le u\le s^{2/3}`$, shift the Bessel integral by $`i\operatorname{arcosh}(n/s)`$. Writing $`\alpha=\operatorname{arcosh}(n/s)`$, its absolute value is bounded by a constant times
+For $`n=s+u s^{1/3}`$ and $`1\le u\le s^{2/3}`$, shift the Bessel integral by $`i\mathrm{arcosh}(n/s)`$. Writing $`\alpha=\mathrm{arcosh}(n/s)`$, its absolute value is bounded by a constant times
 
 ```math
 \frac{\exp[-n\alpha+s\sinh\alpha]}{\sqrt{1+s\sinh\alpha}}
 \;\le\; C_1s^{-1/3}\exp[-c_1u^{3/2}].
 ```
 
-The denominator follows by bounding the contour integral using $`1-\cos\theta\ge 2\theta^2/\pi^2`$ on $`[-\pi,\pi]`$. For the exponent, the function $`r\operatorname{arcosh}(r)-\sqrt{r^2-1}`$ has derivative $`\operatorname{arcosh}(r)`$ and grows at least as a constant times $`(r-1)^{3/2}`$ for $`1\le r\le2`$. For $`n\ge2s`$ the fixed shift $`\operatorname{arcosh}(2)`$ gives exponential decay in $`s`$ and in $`n-2s`$. Negative orders follow by reflection. There are a bounded number of image distances below $`2s`$, since $`L\ge t`$. The total image correction to each needed propagator is bounded by $`C_2 s^{-1/3}\exp(-c_2 C^{3/2})+O(e^{-c_3 s})`$.
+The denominator follows by bounding the contour integral using $`1-\cos\theta\ge 2\theta^2/\pi^2`$ on $`[-\pi,\pi]`$. For the exponent, the function $`r\mathrm{arcosh}(r)-\sqrt{r^2-1}`$ has derivative $`\mathrm{arcosh}(r)`$ and grows at least as a constant times $`(r-1)^{3/2}`$ for $`1\le r\le2`$. For $`n\ge2s`$ the fixed shift $`\mathrm{arcosh}(2)`$ gives exponential decay in $`s`$ and in $`n-2s`$. Negative orders follow by reflection. There are a bounded number of image distances below $`2s`$, since $`L\ge t`$. The total image correction to each needed propagator is bounded by $`C_2 s^{-1/3}\exp(-c_2 C^{3/2})+O(e^{-c_3 s})`$.
 
 In the phase gauge $`i^{x-y}`$, the finite-chain propagator is real because each image order differs from $`x-y`$ by an even integer. Choose $`C`$ so that the image correction is smaller than a fixed fraction of the positive Airy-lobe lower bound. The baseline arrival amplitude is still of order $`t^{-1/3}`$ and each mask summand of its phase-induced change is positive and of order $`t^{-2/3}`$ in that gauge. The constructive detector bounds then follow with changed constants. For the converse, apply the uniform Bessel bound $`|J_n(s)|\le C_3 s^{-1/3}`$ to the bounded number of images of lengths at most $`2s`$ and the exponential estimate to the remaining images. The resulting open-chain bound is uniform in both sites, including any allowed mask placement.
 
