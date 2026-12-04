@@ -48,7 +48,7 @@ To see the bound, integrate the derivative of $`V_I`$ and use the row and column
 
 The long propagator on each side supplies a factor $`O(t^{-1/3})`$ in each matrix element. Thus each actual detector amplitude differs from its ideal-mask value by $`O(\tau e^{3\tau}t^{-2/3})`$. The corresponding covariance difference in each detector entry is perturbed by $`O(\tau e^{3\tau}/t)`$. A sufficiently large fixed $`h`$ preserves the constructive contrast uniformly for every $`w\ge1`$. At any fixed $`h>0`$, the relative error bound is $`O(\tau e^{3\tau}/w)`$, so it also tends to zero as the mask grows. For a rectangular pulse on any $`w`$ sites, the commutator entry sum is at most $`2hw`$. The same proof then bounds the entire arrival change by $`O_h(w t^{-2/3})`$, enough for the shot converse at a fixed hold duration. These estimates assume the potential is applied simultaneously over its specified sites and that it only changes onsite energy during the hold.
 
-If the hopping is paused and each phase is within $`\epsilon`$ of its intended value, the corresponding amplitude perturbation is $`O(\epsilon w t^{-2/3})$ by the same two free-propagator bounds. A small fixed phase error therefore preserves the contrast in the constructive blocks.
+If the hopping is paused and each phase is within $`\epsilon`$ of its intended value, the corresponding amplitude perturbation is $`O(\epsilon w t^{-2/3})`$ by the same two free-propagator bounds. A small fixed phase error therefore preserves the contrast in the constructive blocks.
 
 ## Receiver calibration and detector errors
 

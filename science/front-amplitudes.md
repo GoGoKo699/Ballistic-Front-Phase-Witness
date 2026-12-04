@@ -1,11 +1,11 @@
 # Front amplitudes and phase mask
 
-Let $`s=t/2`$, let $`X`$ be the detector interval, and let $`P_X`$ restrict a one-particle wavefunction to it. The position-space free propagator for the stated hopping Hamiltonian is $`U(u)_{xy}=i^{x-y}J_{x-y}(u)`$, from Fourier transformation of the dispersion $`-\cos k`$. With $`M=\mathrm{diag}(e^{i\phi_y})`$ and $`v_0=P_X U(t)|0\rangle`$, $`v_1=P_X U(s) M U(s)|0\rangle`$, the exact amplitudes satisfy
+Let $`s=t/2`$, let $`X`$ be the detector interval, and let $`P_X`$ restrict a one-particle wavefunction to it. The position-space free propagator for the stated hopping Hamiltonian is $`U(u)_{xy}=i^{x-y}J_{x-y}(u)`$, from Fourier transformation of the dispersion $`-\cos k`$. Let $`S`$ be the set addressed by the phase mask $`M=\mathrm{diag}(e^{i\phi_y})`$. For $`v_0=P_X U(t)|0\rangle`$ and $`v_1=P_X U(s) M U(s)|0\rangle`$, the exact amplitudes satisfy
 
 ```math
 i^{-x}v_0(x)=J_x(t),\qquad
 i^{-x}\big(v_1(x)-v_0(x)\big)
-=\sum_{y:\phi_y\not\equiv 0}
+=\sum_{y\in S}
 (e^{i\phi_y}-1)J_{x-y}(s)J_y(s).
 ```
 
