@@ -1,0 +1,20 @@
+# Ballistic Front Phase Witness
+
+> A tight shot law for detecting a midpoint phase pulse at the ballistic front of a tagged free-fermion chain.
+
+## Science
+
+- [Model and statement](science/README.md) defines binary pulse detection, independent shots, finite filling, detector geometry and allowed local circuits.
+- [Front amplitudes](science/front-amplitudes.md) derives the Bessel propagator, Airy turning-point scaling and phase-mask contrast.
+- [Readout converse](science/readout-converse.md) gives the rank-one Gaussian likelihood, circuit-depth bound and dilute-state information bound.
+- [Receiver construction](science/receiver-construction.md) gives the phase-aligned mode folding, final occupation counts and matching shot guarantee.
+- [Finite apparatus](science/finite-apparatus.md) gives finite-chain, finite-pulse and receiver calibration conditions.
+
+## Study and reproduce
+
+- [Educational bridge](learning/ANCHOR_BRIDGE.md) connects Watrous's treatment of state discrimination and fidelity to repeated front measurements.
+- [Milestones](learning/MILESTONES.md) guides readers from the free propagator to the detector-depth law.
+- [Verification](verification/README.md) gives commands and the scope of the finite checks.
+- [Related work](references/RELATED_WORK.md) compares Airy fronts, local interventions and fermionic readout.
+
+The background filling is a physical property of the input. The receiver acts only on the detector window. Its depth may grow with time, so the coherent gain should be interpreted with the depth and shot costs together.
